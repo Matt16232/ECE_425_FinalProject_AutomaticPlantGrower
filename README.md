@@ -4,16 +4,21 @@ This project is a plant growing system designed to water and give sunlight to an
 # Background & Methodology
 The Microcontroller is programmed to use GPIO, SysTick, and ADC to control the MOSFETs, relays, pump, and light that make up the plant growing system.
 
+![Diagram](./Images/PG_Program_Overview.png)
+
 The Microcontroller intitializes then turns on the light, from there it will sample the analog signal from the soil sensor every 10 seconds while keeping track of the elapsed time. the light will be on for 8 hours and off for 16. the pump will turn on whenever the soil gets too dry. place the soil sensor underthe soil where the water flows in.
 
 # Diagram
 Here is the hardware overview diagram
 
+![Diagram](./Images/PG_Hardware_Overview.png)
 # Results & Demonstration
 Here is the video: 
 1. [link](https://youtu.be/gqpv7rx1bDY)
 2. [link](https://youtube.com/shorts/cko2JvVeCrY?feature=share)
 3. [link](https://youtu.be/DXl3EhSVE5I)
+
+![Image](./Images/In_Class.jpg)
    
    The project was successfully demostrated in class and is ready to be expanded whenever I have the time to do so.
 # Compontents Used
